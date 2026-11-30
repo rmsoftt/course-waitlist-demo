@@ -1,7 +1,7 @@
 ---
 trigger: always_on
 ---
-# Spring Boot Service Slice Rules
+# Spring Boot Service  Rules
 - **Scope**: Single-offering enrollment, drop, and FIFO waitlist promotion slice (`enroll`, `drop`, status query) in Spring Boot. No UI/frontend, catalog, payments, IAM, multi-term, external DB/infra, or policy engine.
 - **Spring Boot & Domain Invariants**:
   - Keep business rules and per-offering concurrency control (`ReentrantLock` or repository/transaction pattern) in the service/domain layer, not controllers.
