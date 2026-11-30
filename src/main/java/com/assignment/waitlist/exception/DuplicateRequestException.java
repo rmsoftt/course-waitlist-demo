@@ -1,4 +1,4 @@
-package com.example.waitlist.exception;
+package com.assignment.waitlist.exception;
 
 public class DuplicateRequestException extends RuntimeException {
     public DuplicateRequestException(String message) {

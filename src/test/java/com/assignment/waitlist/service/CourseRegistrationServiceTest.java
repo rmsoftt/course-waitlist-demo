@@ -1,16 +1,16 @@
-package com.example.waitlist.service;
+package com.assignment.waitlist.service;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-import com.example.waitlist.domain.CourseOffering;
-import com.example.waitlist.domain.EnrollmentActionOutcome;
-import com.example.waitlist.domain.EnrollmentResult;
-import com.example.waitlist.domain.Learner;
-import com.example.waitlist.exception.DuplicateRequestException;
-import com.example.waitlist.exception.InvalidRegistrationOperationException;
-import com.example.waitlist.exception.OfferingNotFoundException;
-import com.example.waitlist.exception.PrerequisiteNotMetException;
-import com.example.waitlist.repository.InMemoryCourseOfferingRepository;
+import com.assignment.waitlist.domain.CourseOffering;
+import com.assignment.waitlist.domain.EnrollmentActionOutcome;
+import com.assignment.waitlist.domain.EnrollmentResult;
+import com.assignment.waitlist.domain.Learner;
+import com.assignment.waitlist.exception.DuplicateRequestException;
+import com.assignment.waitlist.exception.InvalidRegistrationOperationException;
+import com.assignment.waitlist.exception.OfferingNotFoundException;
+import com.assignment.waitlist.exception.PrerequisiteNotMetException;
+import com.assignment.waitlist.repository.InMemoryCourseOfferingRepository;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;

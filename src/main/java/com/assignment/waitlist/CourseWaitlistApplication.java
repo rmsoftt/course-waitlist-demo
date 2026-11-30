@@ -1,4 +1,4 @@
-package com.example.waitlist;
+package com.assignment.waitlist;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

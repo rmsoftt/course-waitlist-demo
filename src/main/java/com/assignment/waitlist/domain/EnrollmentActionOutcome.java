@@ -1,4 +1,4 @@
-package com.example.waitlist.domain;
+package com.assignment.waitlist.domain;
 
 public enum EnrollmentActionOutcome {
     ENROLLED,

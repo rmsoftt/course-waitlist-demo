@@ -1,4 +1,4 @@
-package com.example.waitlist.exception;
+package com.assignment.waitlist.exception;
 
 public class PrerequisiteNotMetException extends RuntimeException {
     public PrerequisiteNotMetException(String learnerId, String requiredCourseId) {

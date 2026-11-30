@@ -1,7 +1,7 @@
-package com.example.waitlist.repository;
+package com.assignment.waitlist.repository;
 
-import com.example.waitlist.domain.CourseOffering;
-import com.example.waitlist.domain.Learner;
+import com.assignment.waitlist.domain.CourseOffering;
+import com.assignment.waitlist.domain.Learner;
 import java.util.Map;
 import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;

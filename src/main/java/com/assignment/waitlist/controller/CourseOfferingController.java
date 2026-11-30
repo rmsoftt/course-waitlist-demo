@@ -1,9 +1,9 @@
-package com.example.waitlist.controller;
+package com.assignment.waitlist.controller;
 
-import com.example.waitlist.domain.EnrollmentResult;
-import com.example.waitlist.dto.DropRequest;
-import com.example.waitlist.dto.EnrollmentRequest;
-import com.example.waitlist.service.CourseRegistrationService;
+import com.assignment.waitlist.domain.EnrollmentResult;
+import com.assignment.waitlist.dto.DropRequest;
+import com.assignment.waitlist.dto.EnrollmentRequest;
+import com.assignment.waitlist.service.CourseRegistrationService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;

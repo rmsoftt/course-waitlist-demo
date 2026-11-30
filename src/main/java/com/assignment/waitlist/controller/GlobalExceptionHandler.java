@@ -1,9 +1,9 @@
-package com.example.waitlist.controller;
+package com.assignment.waitlist.controller;
 
-import com.example.waitlist.exception.DuplicateRequestException;
-import com.example.waitlist.exception.InvalidRegistrationOperationException;
-import com.example.waitlist.exception.OfferingNotFoundException;
-import com.example.waitlist.exception.PrerequisiteNotMetException;
+import com.assignment.waitlist.exception.DuplicateRequestException;
+import com.assignment.waitlist.exception.InvalidRegistrationOperationException;
+import com.assignment.waitlist.exception.OfferingNotFoundException;
+import com.assignment.waitlist.exception.PrerequisiteNotMetException;
 import java.time.Instant;
 import java.util.Map;
 import org.springframework.http.HttpStatus;

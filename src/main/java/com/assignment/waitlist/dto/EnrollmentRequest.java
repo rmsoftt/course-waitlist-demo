@@ -1,4 +1,4 @@
-package com.example.waitlist.dto;
+package com.assignment.waitlist.dto;
 
 import jakarta.validation.constraints.NotBlank;
 
