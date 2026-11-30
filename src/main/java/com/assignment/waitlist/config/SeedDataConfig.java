@@ -15,7 +15,7 @@ public class SeedDataConfig {
     @Bean
     CommandLineRunner seedDemoData(CourseOfferingRepository repository) {
         return args -> {
-            repository.saveOffering(new CourseOffering("CS-201-GENAI", "CS-201", "CS-101", 2));
+            repository.saveOffering(new CourseOffering("CS-201-FALL", "CS-201", "CS-101", 2));
 
             repository.saveLearner(new Learner("learner-1", Set.of("CS-101")));
             repository.saveLearner(new Learner("learner-2", Set.of("CS-101")));
